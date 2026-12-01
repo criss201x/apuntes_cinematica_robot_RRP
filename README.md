@@ -687,6 +687,7 @@ $$\mathbf{p} = \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} -d_3 
 | $d_3$ | Extensión del brazo | Posición: radio en $xy$ |
 | $\theta_2$ | Orientación del efector | Solo orientación — no posición |
 
+### Por qué $\theta_2$ no afecta la posición
 
 
 
