@@ -700,6 +700,9 @@ Con $d_{3,min} \leq d_3 \leq d_{3,max}$ y $\theta_1 \in [0°, 360°)$, el efecto
 # Módulo 4.4 — Cinemática inversa
 > **Fuente:** MATLAB Aplicado a Robótica y Mecatrónica — Fernando Reyes Cortés (Cap. 4)
 
+## El problema inverso
+
+Dado un punto deseado $(x, y, z)$ en el espacio cartesiano, encontrar las variables articulares $(\theta_1, \theta_2, d_3)$ que llevan el efector a ese punto.
 
 
 
