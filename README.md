@@ -706,6 +706,7 @@ Dado un punto deseado $(x, y, z)$ en el espacio cartesiano, encontrar las variab
 
 Es la operación inversa a la cinemática directa:
 
+$$\text{Directa: } (\theta_1, \theta_2, d_3) \longrightarrow (x, y, z)$$
 
 
 
