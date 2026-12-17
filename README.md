@@ -711,5 +711,6 @@ $$\text{Inversa: } (x, y, z) \longrightarrow (\theta_1, \theta_2, d_3)$$
 
 ## Sistema de ecuaciones
 
+De la cinemática directa del robot esférico:
 
 
