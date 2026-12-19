@@ -715,6 +715,7 @@ De la cinemática directa del robot esférico:
 
 $$x = -d_3 \sin\theta_1 \qquad y = d_3 \cos\theta_1 \qquad z = d_1$$
 
+## Restricción estructural
 
 
 
