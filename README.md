@@ -719,6 +719,9 @@ $$x = -d_3 \sin\theta_1 \qquad y = d_3 \cos\theta_1 \qquad z = d_1$$
 
 $z = d_1$ es un parámetro fijo del robot — la altura del efector no es controlable. Si se pide $z \neq d_1$, la solución no existe. Es una restricción del espacio de trabajo, no un problema matemático.
 
+## Solución para $d_3$
+
+Elevando al cuadrado y sumando ambas ecuaciones:
 
 
 
