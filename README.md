@@ -723,6 +723,7 @@ $z = d_1$ es un parámetro fijo del robot — la altura del efector no es contro
 
 Elevando al cuadrado y sumando ambas ecuaciones:
 
+$$x^2 + y^2 = d_3^2\sin^2\theta_1 + d_3^2\cos^2\theta_1 = d_3^2$$
 
 
 
