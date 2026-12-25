@@ -725,6 +725,7 @@ Elevando al cuadrado y sumando ambas ecuaciones:
 
 $$x^2 + y^2 = d_3^2\sin^2\theta_1 + d_3^2\cos^2\theta_1 = d_3^2$$
 
+$$\boxed{d_3 = \sqrt{x^2 + y^2}}$$
 
 
 
