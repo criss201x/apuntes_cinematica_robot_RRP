@@ -729,6 +729,7 @@ $$\boxed{d_3 = \sqrt{x^2 + y^2}}$$
 
 Interpretación geométrica: $d_3$ es la norma del vector $(x, y)$ — el radio en el plano horizontal.
 
+## Solución para $\theta_1$
 
 
 
