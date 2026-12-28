@@ -731,5 +731,8 @@ Interpretación geométrica: $d_3$ es la norma del vector $(x, y)$ — el radio 
 
 ## Solución para $\theta_1$
 
+Dividiendo las ecuaciones para eliminar $d_3$:
+
+
 
 
