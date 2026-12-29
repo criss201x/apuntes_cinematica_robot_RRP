@@ -733,6 +733,6 @@ Interpretación geométrica: $d_3$ es la norma del vector $(x, y)$ — el radio 
 
 Dividiendo las ecuaciones para eliminar $d_3$:
 
-
+$$\frac{x}{y} = -\tan\theta_1$$
 
 
